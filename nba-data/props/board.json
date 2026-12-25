@@ -1,5 +1,5 @@
 {
-"updated": "Fri Dec 25, 2:17 PM ET",
+"updated": "Fri Dec 25, 5:20 PM ET",
 "date": "2026-12-25",
 "games": [
 {
@@ -148,76 +148,16 @@
 "home": "Boston Celtics",
 "start": "2026-12-25T19:30:00.000Z",
 "tip_et": "Fri Dec 25, 2:30 PM ET",
-"started": false,
+"started": true,
 "props": [
-{
-"player": "Pelle Larsson",
-"team": "Miami Heat",
-"stat": "Points",
-"side": "Over",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Zack Cimini",
-"src": "SportsLine",
-"rec": "147-149-0",
-"units": -18.8,
-"line": 10.5,
-"odds": 102.0,
-"posted": "11:11 AM"
-}
-],
-"line": 9.5,
-"odds": -125.0,
-"book": "FanDuel",
-"model": {
-"proj": 11.2,
-"min": 28.2,
-"p": 0.571,
-"push": 0.0,
-"ev": 0.027
-}
-},
-{
-"player": "Derrick White",
-"team": "Boston Celtics",
-"stat": "Reb+Ast",
-"side": "Over",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Prop Bet Guy",
-"src": "SportsLine",
-"rec": "527-481-0",
-"units": -23.1,
-"line": 8.5,
-"odds": -130.0,
-"posted": "10:09 AM"
-}
-],
-"line": 8.5,
-"odds": -125.0,
-"book": "Fanatics",
-"model": {
-"proj": 9.1,
-"min": 32.3,
-"p": 0.516,
-"push": 0.0,
-"ev": -0.07
-}
-},
 {
 "player": "Davion Mitchell",
 "team": "Miami Heat",
 "stat": "Points",
 "side": "Under",
 "n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"status": "closed",
+"why": "Game has started.",
 "experts": [
 {
 "name": "nbaWatts",
@@ -230,14 +170,14 @@
 }
 ],
 "line": 12.5,
-"odds": -120.0,
-"book": "Caesars",
+"odds": -110.0,
+"book": "",
 "model": {
 "proj": 13.2,
 "min": 33.3,
 "p": 0.498,
 "push": 0.0,
-"ev": -0.088
+"ev": -0.05
 }
 },
 {
@@ -246,8 +186,8 @@
 "stat": "Assists",
 "side": "Over",
 "n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"status": "closed",
+"why": "Game has started.",
 "experts": [
 {
 "name": "Joe Dellera",
@@ -260,14 +200,14 @@
 }
 ],
 "line": 6.5,
-"odds": -140.0,
-"book": "theScore Bet",
+"odds": -118.0,
+"book": "",
 "model": {
 "proj": 6.7,
 "min": 35.4,
 "p": 0.461,
 "push": 0.0,
-"ev": -0.209
+"ev": -0.148
 }
 },
 {
@@ -276,8 +216,8 @@
 "stat": "Threes",
 "side": "Over",
 "n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"status": "closed",
+"why": "Game has started.",
 "experts": [
 {
 "name": "Prop Bomb \ud83c\udfdd",
@@ -290,14 +230,14 @@
 }
 ],
 "line": 1.5,
-"odds": 135.0,
-"book": "BetMGM",
+"odds": 150.0,
+"book": "",
 "model": {
 "proj": 1.1,
 "min": 32.9,
 "p": 0.276,
 "push": 0.0,
-"ev": -0.351
+"ev": -0.31
 }
 },
 {
@@ -306,8 +246,8 @@
 "stat": "Threes",
 "side": "Over",
 "n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"status": "closed",
+"why": "Game has started.",
 "experts": [
 {
 "name": "Sandy Plashkes",
@@ -320,14 +260,14 @@
 }
 ],
 "line": 2.5,
-"odds": 100.0,
-"book": "Fanatics",
+"odds": -105.0,
+"book": "",
 "model": {
 "proj": 2.1,
 "min": 29.7,
 "p": 0.3,
 "push": 0.0,
-"ev": -0.401
+"ev": -0.415
 }
 }
 ],
@@ -339,66 +279,36 @@
 "home": "Los Angeles Lakers",
 "start": "2026-12-25T22:00:00.000Z",
 "tip_et": "Fri Dec 25, 5:00 PM ET",
-"started": false,
+"started": true,
 "props": [
 {
-"player": "LeBron James",
-"team": "Philadelphia 76ers",
-"stat": "Threes",
+"player": "Austin Reaves",
+"team": "Los Angeles Lakers",
+"stat": "Assists",
 "side": "Over",
 "n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"status": "closed",
+"why": "Game has started.",
 "experts": [
 {
-"name": "Larry Hartstein",
-"src": "SportsLine",
-"rec": "286-243-0",
-"units": -3.4,
-"line": 1.5,
-"odds": -118.0,
-"posted": "10:21 PM"
+"name": "Sandy Plashkes",
+"src": "Action Network",
+"rec": "341-292-30",
+"units": 7.2,
+"line": 6.5,
+"odds": -115.0,
+"posted": "4:57 PM"
 }
 ],
-"line": 1.5,
-"odds": -142.0,
-"book": "FanDuel",
+"line": 6.5,
+"odds": -115.0,
+"book": "",
 "model": {
-"proj": 2.0,
-"min": 32.7,
-"p": 0.614,
+"proj": 5.2,
+"min": 34.2,
+"p": 0.252,
 "push": 0.0,
-"ev": 0.047
-}
-},
-{
-"player": "LeBron James",
-"team": "Philadelphia 76ers",
-"stat": "Points",
-"side": "Over",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Prop Bet Guy",
-"src": "SportsLine",
-"rec": "527-481-0",
-"units": -23.1,
-"line": 18.5,
-"odds": -123.0,
-"posted": "5:35 PM"
-}
-],
-"line": 19.5,
-"odds": -113.0,
-"book": "Caesars",
-"model": {
-"proj": 17.9,
-"min": 32.7,
-"p": 0.383,
-"push": 0.0,
-"ev": -0.278
+"ev": -0.53
 }
 },
 {
@@ -406,9 +316,9 @@
 "team": "Los Angeles Lakers",
 "stat": "Points",
 "side": "Over",
-"n_experts": 4,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"n_experts": 3,
+"status": "closed",
+"why": "Game has started.",
 "experts": [
 {
 "name": "nbaWatts",
@@ -436,26 +346,17 @@
 "line": 24.5,
 "odds": 400.0,
 "posted": "5:57 AM"
-},
-{
-"name": "Mike Barner",
-"src": "SportsLine",
-"rec": "694-596-0",
-"units": -21.9,
-"line": 16.5,
-"odds": -143.0,
-"posted": "10:54 PM"
 }
 ],
-"line": 17.5,
-"odds": -115.0,
-"book": "theScore Bet",
+"line": 24.5,
+"odds": 400.0,
+"book": "",
 "model": {
 "proj": 12.4,
 "min": 27.9,
-"p": 0.207,
+"p": 0.05,
 "push": 0.0,
-"ev": -0.612
+"ev": -0.75
 }
 }
 ],
@@ -489,14 +390,14 @@
 }
 ],
 "line": 9.5,
-"odds": -104.0,
-"book": "Caesars",
+"odds": -100.0,
+"book": "FanDuel",
 "model": {
 "proj": 10.5,
 "min": 27.5,
 "p": 0.529,
 "push": 0.0,
-"ev": 0.038
+"ev": 0.059
 }
 },
 {
@@ -520,7 +421,7 @@
 ],
 "line": 17.5,
 "odds": -110.0,
-"book": "Fanatics",
+"book": "theScore Bet",
 "model": {
 "proj": 18.7,
 "min": 30.8,
@@ -549,14 +450,14 @@
 }
 ],
 "line": 31.5,
-"odds": -114.0,
-"book": "FanDuel",
+"odds": -120.0,
+"book": "BetMGM",
 "model": {
 "proj": 30.4,
 "min": 35.1,
 "p": 0.415,
 "push": 0.0,
-"ev": -0.22
+"ev": -0.239
 }
 }
 ],
@@ -621,15 +522,15 @@
 "posted": "10:31 AM"
 }
 ],
-"line": 9.5,
-"odds": 110.0,
-"book": "Caesars",
+"line": 8.5,
+"odds": -140.0,
+"book": "Fanatics",
 "model": {
 "proj": 8.8,
 "min": 33.3,
-"p": 0.354,
+"p": 0.476,
 "push": 0.0,
-"ev": -0.256
+"ev": -0.184
 }
 },
 {
@@ -652,14 +553,14 @@
 }
 ],
 "line": 24.5,
-"odds": -105.0,
-"book": "BetMGM",
+"odds": -110.0,
+"book": "Caesars",
 "model": {
 "proj": 21.7,
 "min": 33.3,
 "p": 0.336,
 "push": 0.0,
-"ev": -0.344
+"ev": -0.359
 }
 }
 ],
