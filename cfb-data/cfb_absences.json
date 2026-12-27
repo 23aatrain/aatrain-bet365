@@ -918,6 +918,87 @@
       "source": "https://www.theozarkedge.com/cfb/opt-outs/",
       "first_seen": "2026-12-26T12:00:00Z",
       "note": "Ozark Edge tracker (updated Dec 26) lists portal; no date or bowl ruling found; first_seen is the tracker date"
+    },
+    {
+      "team": "East Carolina",
+      "player": "Tomas O'Halloran",
+      "pos": "P",
+      "reason": "transfer portal reported",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "SBR tracker (table updated Dec 18) lists portal; no dated report or bowl ruling found; punter"
+    },
+    {
+      "team": "Oklahoma State",
+      "player": "Tate Romney",
+      "pos": "LB",
+      "reason": "injury",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "questionable on SBR tracker; missed the last 4 regular-season games (old injury)"
+    },
+    {
+      "team": "Oklahoma State",
+      "player": "Louie Canepa",
+      "pos": "C",
+      "reason": "transfer portal reported",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "center; SBR lists portal, bowl status TBD. Starter status unknown"
+    },
+    {
+      "team": "East Carolina",
+      "player": "Ayden Duncanson",
+      "pos": "DB",
+      "reason": "injury",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "questionable on SBR tracker; sidelined since Week 9 (old injury)"
+    },
+    {
+      "team": "Oregon",
+      "player": "Dierre Hill Jr.",
+      "pos": "RB",
+      "reason": "injury",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "questionable on SBR tracker; missed regular-season finale (old injury)"
+    },
+    {
+      "team": "Duke",
+      "player": "Kobe Smith",
+      "pos": "DE",
+      "reason": "injury",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "questionable on SBR tracker; missed final 2 regular-season games (old injury)"
+    },
+    {
+      "team": "Kentucky",
+      "player": "CJ Baxter",
+      "pos": "RB",
+      "reason": "injury",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "questionable on SBR tracker; missed regular-season finale (old injury)"
+    },
+    {
+      "team": "South Carolina",
+      "player": "Judge Collier",
+      "pos": "CB",
+      "reason": "hamstring",
+      "source": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+      "first_seen": "2026-12-18T12:00:00Z",
+      "note": "SBD: limited by hamstring, improved at Dec 26 practice; missed regular-season finale (old injury)"
+    },
+    {
+      "team": "South Carolina",
+      "player": "Caleb Herring",
+      "pos": "EDGE",
+      "reason": "injury",
+      "source": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+      "first_seen": "2026-12-21T12:00:00Z",
+      "note": "SBD lists questionable, no date"
     }
   ],
   "absences": [
@@ -3807,6 +3888,14 @@
       "source": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain",
       "first_seen": "2026-12-21T13:00:00Z",
       "note": "TE; Lashlee confirmed he skips the Sun Bowl for Senior Bowl/NFL draft prep (Roundtable Dec 21, earliest dated report found; also on SBD tracker)"
+    },
+    {
+      "team": "Duke",
+      "player": "Walker Eget",
+      "reason": "injury (finger surgery)",
+      "source": "https://www.espn.com/college-football/story/_/id/50892953/sources-duke-qb-walker-eget-finger-holiday-bowl",
+      "first_seen": "2026-12-27T18:38:00Z",
+      "note": "Starting QB; hurt throwing-hand finger Oct 23 vs Virginia but played all 12 games; ESPN/Thamel Dec 27 (Sunday afternoon): having surgery, out for the Holiday Bowl; Dan Mahan to make first career start. Earliest timed report found: Yahoo/Fayetteville Observer 18:38 UTC."
     }
   ]
 }
